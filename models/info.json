@@ -1,0 +1,132 @@
+{
+ "version": "4",
+ "best_model": "XGBoost",
+ "features": [
+  "city",
+  "district",
+  "front",
+  "area",
+  "age",
+  "bedrooms",
+  "bathrooms",
+  "livingrooms",
+  "kitchen",
+  "garage",
+  "driver_room",
+  "maid_room",
+  "furnished",
+  "ac",
+  "roof",
+  "pool",
+  "frontyard",
+  "basement",
+  "duplex",
+  "stairs",
+  "elevator",
+  "fireplace",
+  "new_build",
+  "master",
+  "corner",
+  "renovated",
+  "luxury",
+  "annex",
+  "lat",
+  "lon"
+ ],
+ "categorical": [
+  "city",
+  "district",
+  "front"
+ ],
+ "numeric": [
+  "area",
+  "age",
+  "bedrooms",
+  "bathrooms",
+  "livingrooms",
+  "lat",
+  "lon"
+ ],
+ "binary": [
+  "kitchen",
+  "garage",
+  "driver_room",
+  "maid_room",
+  "furnished",
+  "ac",
+  "roof",
+  "pool",
+  "frontyard",
+  "basement",
+  "duplex",
+  "stairs",
+  "elevator",
+  "fireplace",
+  "new_build",
+  "master",
+  "corner",
+  "renovated",
+  "luxury",
+  "annex"
+ ],
+ "text_flags": [
+  "new_build",
+  "master",
+  "corner",
+  "renovated",
+  "luxury",
+  "annex"
+ ],
+ "geo": [
+  "lat",
+  "lon"
+ ],
+ "monotonic_increasing": [
+  "ac",
+  "annex",
+  "area",
+  "basement",
+  "driver_room",
+  "elevator",
+  "frontyard",
+  "furnished",
+  "garage",
+  "kitchen",
+  "luxury",
+  "maid_room",
+  "master",
+  "pool",
+  "renovated",
+  "roof"
+ ],
+ "resid_q10": -0.315610878730201,
+ "resid_q90": 0.315610878730201,
+ "band_by_city": {
+  "الخبر": [
+   -0.33361263611454817,
+   0.33361263611454817
+  ],
+  "الدمام": [
+   -0.25650869970051104,
+   0.25650869970051104
+  ],
+  "الرياض": [
+   -0.3087159756217659,
+   0.3087159756217659
+  ],
+  "جدة": [
+   -0.3953680754374691,
+   0.3953680754374691
+  ]
+ },
+ "interval_method": "split-conformal (CV residuals), alpha=0.20",
+ "coverage_test": {
+  "الخبر": 0.8,
+  "الدمام": 0.895,
+  "الرياض": 0.747,
+  "جدة": 0.863,
+  "الكل": 0.792
+ },
+ "n_train": 1134,
+ "n_test": 284
+}

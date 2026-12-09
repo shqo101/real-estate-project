@@ -1,0 +1,35 @@
+[server]
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "'IBM Plex Sans Arabic':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap, sans-serif"
+baseRadius = "10px"
+showWidgetBorder = true
+chartCategoricalColors = ["#3B82F6", "#14B8A6", "#F59E0B", "#A855F7", "#EF4444", "#64748B"]
+
+[theme.light]
+primaryColor = "#2563EB"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E293B"
+borderColor = "#DCE2EA"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F4F8"
+borderColor = "#E3E8EF"
+
+[theme.dark]
+primaryColor = "#60A5FA"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#171C26"
+textColor = "#E5E9F0"
+borderColor = "#283041"
+
+[theme.dark.sidebar]
+backgroundColor = "#121722"
+secondaryBackgroundColor = "#1B2130"
+borderColor = "#252D3D"

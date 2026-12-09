@@ -1,0 +1,5 @@
+﻿step,step_en,n_features,MAE (SAR),MAPE %,R2,CV log-MAE,CV std
+النموذج الأساسي,Baseline,22,24684,25.0,0.563,0.2365,0.0133
++ الموقع الجغرافي,+ Location (lat/lon),24,22351,22.4,0.623,0.2051,0.0133
++ نص الإعلان,+ Ad text features,30,22465,22.4,0.619,0.2046,0.0144
++ قيود المزايا,+ Monotonic constraints,30,22037,22.3,0.643,0.2061,0.0156

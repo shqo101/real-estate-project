@@ -1,0 +1,4 @@
+model,MAE (SAR),MAPE %,R2,CV log-MAE,CV std,best_params
+XGBoost,22037,22.3,0.643,0.2061,0.0156,"{""subsample"": 0.9, ""n_estimators"": 900, ""min_child_weight"": 5, ""max_depth"": 3, ""learning_rate"": 0.02, ""colsample_bytree"": 0.8}"
+Ridge Regression,24937,24.8,0.563,0.227,0.013,"{""alpha"": 0.3}"
+Random Forest,26637,25.3,0.461,0.2437,0.0112,"{""n_estimators"": 400, ""min_samples_leaf"": 2, ""max_features"": 0.3, ""max_depth"": null}"

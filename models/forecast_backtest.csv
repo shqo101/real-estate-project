@@ -1,0 +1,17 @@
+﻿city,model,MAPE %
+الخبر,Naive,4.8
+الخبر,Drift,5.0
+الخبر,ETS (damped),4.7
+الخبر,"ARIMA(1,1,0)",4.9
+الدمام,Naive,9.2
+الدمام,Drift,8.6
+الدمام,ETS (damped),7.1
+الدمام,"ARIMA(1,1,0)",8.1
+الرياض,Naive,9.7
+الرياض,Drift,6.5
+الرياض,ETS (damped),9.6
+الرياض,"ARIMA(1,1,0)",8.0
+جدة,Naive,3.9
+جدة,Drift,4.0
+جدة,ETS (damped),6.1
+جدة,"ARIMA(1,1,0)",3.4

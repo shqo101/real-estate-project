@@ -1,0 +1,10 @@
+{
+ "rows_before": 3718,
+ "after_duplicates": 1513,
+ "after_min_price": 1489,
+ "after_area_range": 1487,
+ "after_outliers": 1418,
+ "with_coords": 1.0,
+ "rows_after": 1418,
+ "districts": 80
+}

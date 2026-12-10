@@ -1,5 +1,5 @@
 [server]
-headless = false
+headless = true   # never wait for input (needed on Streamlit Cloud); run.bat opens the browser locally
 
 [browser]
 gatherUsageStats = false

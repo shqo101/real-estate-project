@@ -27,5 +27,5 @@ if "%TRAINED%"=="0" (
 )
 
 echo [3/3] Opening the app...
-streamlit run app.py
+streamlit run app.py --server.headless false
 pause
